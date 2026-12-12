@@ -1,57 +1,9 @@
 {
-  "generatedAt": "2026-12-12T20:46:04.828Z",
+  "generatedAt": "2026-12-12T22:47:25.261Z",
   "source": "GDELT DOC 2.0 API",
   "timespan": "24h",
-  "count": 249,
+  "count": 188,
   "articles": [
-    {
-      "title": "UK drivers could face £1 , 000 fine over hazard lights gesture",
-      "url": "https://www.echo-news.co.uk/news/26812528.uk-drivers-face-1-000-fine-hazard-lights-gesture/",
-      "domain": "echo-news.co.uk",
-      "country": "United Kingdom",
-      "topic": "Top",
-      "lang": "English",
-      "image": "https://www.echo-news.co.uk/resources/images/21831293.jpg?type=og-image",
-      "date": "2026-12-12T08:30:00.000Z",
-      "lat": 54.018,
-      "lng": -0.044
-    },
-    {
-      "title": "Chief Festival Officer Named for Vizag Margasira Mahotsavam",
-      "url": "https://www.yovizag.com/chief-festival-officer-named-for-vizag-margasira-mahotsavam/",
-      "domain": "yovizag.com",
-      "country": "India",
-      "topic": "Top",
-      "lang": "English",
-      "image": "https://www.yovizag.com/wp-content/uploads/2026/12/2-58.png",
-      "date": "2026-12-12T08:30:00.000Z",
-      "lat": 20.732,
-      "lng": 76.634
-    },
-    {
-      "title": "  Treaty is eternal : One year on , crowds gather to celebrate and send message to Wilson",
-      "url": "https://www.smh.com.au/national/victoria/treaty-is-eternal-one-year-on-crowds-gather-to-celebrate-and-send-message-to-wilson-20261212-p61lwh.html",
-      "domain": "smh.com.au",
-      "country": "Australia",
-      "topic": "Top",
-      "lang": "English",
-      "image": "https://static.ffx.io/images/$zoom_0.3973%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_71%2C$y_87/t_crop_custom/q_86%2Cf_auto/dbe1ff27ea50a14ecb74fe87b6920628410cf309",
-      "date": "2026-12-12T08:30:00.000Z",
-      "lat": -28.77,
-      "lng": 134.038
-    },
-    {
-      "title": "Celtics Beat Spurs for NBA Cup Bracket Championship , Full Box Score Player Stats & Highlights",
-      "url": "https://bleacherreport.com/articles/25544205-celtics-beat-spurs-nba-cup-bracket-championship-full-box-score-player-stats-highlights",
-      "domain": "bleacherreport.com",
-      "country": "United States",
-      "topic": "Top",
-      "lang": "English",
-      "image": "https://gsp-image-cdn.wmsports.io/cms/prod/bleacher-report/2026-12/image-(17).png",
-      "date": "2026-12-12T08:30:00.000Z",
-      "lat": 40.01,
-      "lng": -98.932
-    },
     {
       "title": "Use of bee - killing pesticides in united kingdom being approved  in secret , campaigners say | Pesticides",
       "url": "https://www.theguardian.com/environment/2026/dec/12/bee-killing-pesticides-uk-being-approved-wildlife-trusts",
@@ -197,6 +149,18 @@
       "lng": 87.894
     },
     {
+      "title": "  Treaty is eternal : One year on , crowds gather to celebrate and send message to Wilson",
+      "url": "https://www.smh.com.au/national/victoria/treaty-is-eternal-one-year-on-crowds-gather-to-celebrate-and-send-message-to-wilson-20261212-p61lwh.html",
+      "domain": "smh.com.au",
+      "country": "Australia",
+      "topic": "Politics",
+      "lang": "English",
+      "image": "https://static.ffx.io/images/$zoom_0.3973%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_71%2C$y_87/t_crop_custom/q_86%2Cf_auto/dbe1ff27ea50a14ecb74fe87b6920628410cf309",
+      "date": "2026-12-12T08:30:00.000Z",
+      "lat": -28.77,
+      "lng": 134.038
+    },
+    {
       "title": "Amit Shah dials Sharad Pawar , extends wishes on 86th birthday",
       "url": "http://www.bignewsnetwork.com/news/279499148/amit-shah-dials-sharad-pawar-extends-wishes-on-86th-birthday",
       "domain": "bignewsnetwork.com",
@@ -281,796 +245,16 @@
       "lng": -99.43
     },
     {
-      "title": "Discover Romania Living Heritage",
-      "url": "http://www.dhakacourier.com.bd/news/Society/Discover-Romania%E2%80%99s-Living-Heritage/10702",
-      "domain": "dhakacourier.com.bd",
-      "country": "Bangladesh",
-      "topic": "World",
+      "title": "Celtics Beat Spurs for NBA Cup Bracket Championship , Full Box Score Player Stats & Highlights",
+      "url": "https://bleacherreport.com/articles/25544205-celtics-beat-spurs-nba-cup-bracket-championship-full-box-score-player-stats-highlights",
+      "domain": "bleacherreport.com",
+      "country": "United States",
+      "topic": "Sports",
       "lang": "English",
-      "image": "https://sgp1.digitaloceanspaces.com/dhakacourier-bucket/news/rUgaKWPmJBdS4l5iQ8bfhDmer04tV8BDKwIYoUfs.jpg",
+      "image": "https://gsp-image-cdn.wmsports.io/cms/prod/bleacher-report/2026-12/image-(17).png",
       "date": "2026-12-12T08:30:00.000Z",
-      "lat": 24.264,
-      "lng": 89.502
-    },
-    {
-      "title": "Horrified friends watch as crocodile drags kayaker out of boat and kills him",
-      "url": "https://www.dailystar.co.uk/news/world-news/horrified-friends-watch-crocodile-drags-37963278",
-      "domain": "dailystar.co.uk",
-      "country": "United Kingdom",
-      "topic": "World",
-      "lang": "English",
-      "image": "https://i2-prod.dailystar.co.uk/article37963277.ece/ALTERNATES/s1200d/0_Two-kayakers-caught-the-horrific-moment.jpg",
-      "date": "2026-12-12T08:30:00.000Z",
-      "lat": 56.826,
-      "lng": -0.146
-    },
-    {
-      "title": "Refined Energy Corp . Announces Filing of Independent NI 43 - 101 Technical Report on the Golden Goose Property",
-      "url": "https://www.stratfordbeaconherald.com/press-releases/globe-newswire/refined-energy-corp-announces-filing-of-independent-ni-43-101-technical-report-on-the-golden-goose-property/",
-      "domain": "stratfordbeaconherald.com",
-      "country": "Canada",
-      "topic": "Top",
-      "lang": "English",
-      "image": "https://ml.globenewswire.com/Resource/Download/79fe16f3-919a-4ebd-9672-fcd3a4c7106a/1-map-goldengoose.png",
-      "date": "2026-12-12T01:30:00.000Z",
-      "lat": 61.392,
-      "lng": -95.378
-    },
-    {
-      "title": "In election focused on affordability , voters in this California city doubled a soda tax",
-      "url": "https://www.capradio.org/articles/2026/12/11/in-election-focused-on-affordability-voters-in-this-california-city-doubled-a-soda-tax/",
-      "domain": "capradio.org",
-      "country": "United States",
-      "topic": "Top",
-      "lang": "English",
-      "image": "https://www.capradio.org/media/12284461/121126-sodatax-p.jpg",
-      "date": "2026-12-12T01:30:00.000Z",
-      "lat": 38.228,
-      "lng": -97.528
-    },
-    {
-      "title": "Sangoma Technologies Corporation Obtains Final Court Approval and All Required Regulatory Approvals for Plan of Arrangement with BRC Group Holdings , Inc . ",
-      "url": "https://nationalpost.com/press-releases/business-wire/sangoma-technologies-corporation-obtains-final-court-approval-and-all-required-regulatory-approvals-for-plan-of-arrangement-with-brc-group-holdings-inc/",
-      "domain": "nationalpost.com",
-      "country": "Canada",
-      "topic": "Top",
-      "lang": "English",
-      "image": "https://cts.businesswire.com/ct/CT?id=bwnews&sty=20261211622725r1&sid=cnpm5&distro=ftp",
-      "date": "2026-12-12T01:30:00.000Z",
-      "lat": 59.49,
-      "lng": -93.002
-    },
-    {
-      "title": "Christian Doctors Challenge Law Requiring Them to Promote Euthanasia",
-      "url": "https://news.crossmap.com/2026/12/11/christian-doctors-challenge-law-requiring-them-to-promote-euthanasia/",
-      "domain": "news.crossmap.com",
-      "country": "United States",
-      "topic": "Top",
-      "lang": "English",
-      "image": "https://d1fn2c2m2gnvoh.cloudfront.net/img/us/dc/dce8a65b606c82cf900ffa08210a0f0fdd2ee67e479af782f2d9bd96ea49652c_w1200.webp",
-      "date": "2026-12-12T01:30:00.000Z",
-      "lat": 38.876,
-      "lng": -99.136
-    },
-    {
-      "title": "Essence Festival Insider on How The Event Lost Its Way",
-      "url": "https://www.theroot.com/ultimate-essence-festival-insider-on-how-the-event-lost-2000139602",
-      "domain": "theroot.com",
-      "country": "United States",
-      "topic": "Top",
-      "lang": "English",
-      "image": "https://assets-server.theroot.com/wp-content/uploads/2026/12/11142000/Gina_Headshot.jpg",
-      "date": "2026-12-12T01:30:00.000Z",
-      "lat": 38.174,
-      "lng": -97.33
-    },
-    {
-      "title": "Two dead , including gunman , in US mosque shooting",
-      "url": "https://www.examiner.com.au/story/9407833/two-dead-including-gunman-in-us-mosque-shooting/",
-      "domain": "examiner.com.au",
-      "country": "Australia",
-      "topic": "Top",
-      "lang": "English",
-      "image": "https://www.examiner.com.au/images/transform/v1/crop/frm/silverstone-feed-data/3f9208ac-062c-4cb1-a9c5-321fe24a75c8.jpg/r0_90_800_510_w1200_h630_fmax.jpg",
-      "date": "2026-12-12T01:30:00.000Z",
-      "lat": -27.648,
-      "lng": 134.962
-    },
-    {
-      "title": "Tech stocks stage mild recovery Friday , Nasdaq notches up 254 points",
-      "url": "http://www.newyorktelegraph.com/news/279498587/tech-stocks-stage-mild-recovery-friday-nasdaq-notches-up-254-points",
-      "domain": "newyorktelegraph.com",
-      "country": "United States",
-      "topic": "Top",
-      "lang": "English",
-      "image": "https://chitra-api.kreatio.com/api/v1/wps/5e9048d/05167be7-991f-4c9c-90f1-9cda9360200c/3/Wall-st-pic-600x315.jpg",
-      "date": "2026-12-12T01:30:00.000Z",
-      "lat": 37.406,
-      "lng": -95.53
-    },
-    {
-      "title": "Catch Me Up : Why airports are breaking",
-      "url": "https://www.ktvh.com/shows/catch-me-up/catch-me-up-why-airports-are-breaking",
-      "domain": "ktvh.com",
-      "country": "United States",
-      "topic": "Top",
-      "lang": "English",
-      "image": "https://ewscripps.brightspotcdn.com/f5/6a/6b3301d34f2a9a7f4b59892c7531/maxresdefault-19.jpg",
-      "date": "2026-12-12T01:30:00.000Z",
-      "lat": 38.306,
-      "lng": -98.026
-    },
-    {
-      "title": "Tech stocks stage mild recovery Friday , Nasdaq notches up 254 points",
-      "url": "http://www.bostonstar.com/news/279498587/tech-stocks-stage-mild-recovery-friday-nasdaq-notches-up-254-points",
-      "domain": "bostonstar.com",
-      "country": "United States",
-      "topic": "Top",
-      "lang": "English",
-      "image": "https://chitra-api.kreatio.com/api/v1/wps/5e9048d/05167be7-991f-4c9c-90f1-9cda9360200c/3/Wall-st-pic-600x315.jpg",
-      "date": "2026-12-12T01:30:00.000Z",
-      "lat": 36.938,
-      "lng": -94.498
-    },
-    {
-      "title": "Accused suitcase murderer  bizarre  courtroom antics",
-      "url": "https://www.examiner.com.au/story/9407832/accused-suitcase-murderers-bizarre-courtroom-antics/",
-      "domain": "examiner.com.au",
-      "country": "Australia",
-      "topic": "Top",
-      "lang": "English",
-      "image": "https://www.examiner.com.au/images/transform/v1/crop/frm/silverstone-feed-data/d9794283-1fda-4d31-a536-ec6f2591f8ff.jpg/r0_90_800_510_w1200_h630_fmax.jpg",
-      "date": "2026-12-12T01:30:00.000Z",
-      "lat": -29.574,
-      "lng": 135.928
-    },
-    {
-      "title": "Medi - Cal is changing in 2027 . 5 things you need to know about the new rules",
-      "url": "https://www.capradio.org/articles/2026/12/11/medi-cal-is-changing-in-2027-5-things-you-need-to-know-about-the-new-rules/",
-      "domain": "capradio.org",
-      "country": "United States",
-      "topic": "Top",
-      "lang": "English",
-      "image": "https://www.capradio.org/media/12284458/121126_nurse_p.jpg",
-      "date": "2026-12-12T01:30:00.000Z",
-      "lat": 36.878,
-      "lng": -98.014
-    },
-    {
-      "title": "No verdict yet in Sheng Thao corruption trial – NBC Bay Area",
-      "url": "https://www.nbcbayarea.com/news/local/sheng-thao-corruption-trial-jury-deliberations-continue/4190271/",
-      "domain": "nbcbayarea.com",
-      "country": "United States",
-      "topic": "Top",
-      "lang": "English",
-      "image": "https://media.nbcbayarea.com/2026/12/Thao-Defendants.png",
-      "date": "2026-12-12T01:30:00.000Z",
-      "lat": 38.966,
-      "lng": -96.124
-    },
-    {
-      "title": "Christian medical group , physician sue Delaware over assisted suicide mandate",
-      "url": "https://news.crossmap.com/2026/12/11/christian-medical-group-physician-sue-delaware-over-assisted-suicide-mandate/",
-      "domain": "news.crossmap.com",
-      "country": "United States",
-      "topic": "Top",
-      "lang": "English",
-      "image": "https://d1fn2c2m2gnvoh.cloudfront.net/img/us/26/26bac2a56166295533b5cca2432d1e71a2bb2cd4aad9601a8c71e2ed6f887ea8_w1200.webp",
-      "date": "2026-12-12T01:30:00.000Z",
-      "lat": 40.904,
-      "lng": -97.006
-    },
-    {
-      "title": "Rams Injury Report : Myles Garrett Expected to Play in Pivotal Week 14 Matchup vs . 49ers",
-      "url": "https://www.si.com/nfl/rams/onsi/rams-injury-report-myles-garrett-expected-to-play-49ers-week-14",
-      "domain": "si.com",
-      "country": "United States",
-      "topic": "Top",
-      "lang": "English",
-      "image": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_0,w_5622,h_3162/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/ram_digest/01m9kq8vrwhpfhsmc78d.jpg",
-      "date": "2026-12-12T01:30:00.000Z",
-      "lat": 38.756,
-      "lng": -95.938
-    },
-    {
-      "title": "  We believe this was a targeted attack  says Milwaukee Police Chief",
-      "url": "https://www.koaa.com/us-news/crime/police-respond-to-milwaukee-islamic-center-shooting-multiple-victims-possible",
-      "domain": "koaa.com",
-      "country": "United States",
-      "topic": "Top",
-      "lang": "English",
-      "image": "https://ewscripps.brightspotcdn.com/36/88/7117333c4200a0b1ef142de9a009/screenshot-2026-12-11-at-1-25-44-pm.png",
-      "date": "2026-12-12T01:30:00.000Z",
-      "lat": 38.552,
-      "lng": -99.286
-    },
-    {
-      "title": "Pope Leo urges Catholics to report abuses by clergy",
-      "url": "https://www.examiner.com.au/story/9407865/pope-leo-urges-catholics-to-report-abuses-by-clergy/",
-      "domain": "examiner.com.au",
-      "country": "Australia",
-      "topic": "Top",
-      "lang": "English",
-      "image": "https://www.examiner.com.au/images/transform/v1/crop/frm/silverstone-feed-data/a9e131c6-110c-4b32-98b3-670794d1debd.jpg/r0_90_800_510_w1200_h630_fmax.jpg",
-      "date": "2026-12-12T01:30:00.000Z",
-      "lat": -24.204,
-      "lng": 133.054
-    },
-    {
-      "title": "Justin Timberlake Finally Speaks Out On Britney Spear Memoir",
-      "url": "https://lake1023.iheart.com/content/2026-12-11-justin-timberlake-finally-speaks-out-on-britney-spears-memoir/",
-      "domain": "lake1023.iheart.com",
-      "country": "United States",
-      "topic": "Top",
-      "lang": "English",
-      "image": "https://i.iheart.com/v3/re/new_assets/6b1c4aa91887f17e29a54ba1?ops=gravity(%22north%22),fit(1200,675),quality(65)",
-      "date": "2026-12-12T01:30:00.000Z",
-      "lat": 35.234,
-      "lng": -97.066
-    },
-    {
-      "title": "How Josh Downs Matched the Chief Standard in a Month",
-      "url": "https://www.si.com/nfl/chiefs/onsi/how-josh-downs-matched-the-chiefs-standard-in-a-month-01m9kpgxb4d4",
-      "domain": "si.com",
-      "country": "United States",
-      "topic": "Top",
-      "lang": "English",
-      "image": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_0,w_7318,h_4116/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/arrowhead_report/01m9kq5kmwbct0b9dncj.jpg",
-      "date": "2026-12-12T01:30:00.000Z",
-      "lat": 40.358,
-      "lng": -98.722
-    },
-    {
-      "title": "Helena - area students get a taste of Montana through bison jerky",
-      "url": "https://www.ktvh.com/news/helena-area-students-get-a-taste-of-montana-through-bison-jerky",
-      "domain": "ktvh.com",
-      "country": "United States",
-      "topic": "Top",
-      "lang": "English",
-      "image": "http://ewscripps-brightspot.s3.amazonaws.com/0d/6b/6cc5d7584b378fed51a97a346a35/jerky.jpg",
-      "date": "2026-12-12T01:30:00.000Z",
-      "lat": 37.34,
-      "lng": -99.52
-    },
-    {
-      "title": "Montana woman reflects on pioneering America cashmere industry",
-      "url": "https://www.ktvh.com/news/montana-ag-network/from-goat-to-garment-montana-woman-reflects-on-pioneering-americas-cashmere-industry",
-      "domain": "ktvh.com",
-      "country": "United States",
-      "topic": "Top",
-      "lang": "English",
-      "image": "http://ewscripps-brightspot.s3.amazonaws.com/e9/7c/2e4d88d344c1bda46fe4254a835e/dsc03755.JPG",
-      "date": "2026-12-12T01:30:00.000Z",
-      "lat": 36.764,
-      "lng": -97.684
-    },
-    {
-      "title": "Catch Me Up : Why airports are breaking",
-      "url": "https://www.koaa.com/shows/catch-me-up/catch-me-up-why-airports-are-breaking",
-      "domain": "koaa.com",
-      "country": "United States",
-      "topic": "Top",
-      "lang": "English",
-      "image": "https://ewscripps.brightspotcdn.com/f5/6a/6b3301d34f2a9a7f4b59892c7531/maxresdefault-19.jpg",
-      "date": "2026-12-12T01:30:00.000Z",
-      "lat": 40.772,
-      "lng": -99.478
-    },
-    {
-      "title": "Virginia Children Ombudsman calls for more transparency about child deaths",
-      "url": "https://www.wtvr.com/news/local-news/if-other-states-can-do-it-why-isnt-virginia-watchdog-questions-secrecy-surrounding-child-deaths",
-      "domain": "wtvr.com",
-      "country": "United States",
-      "topic": "Top",
-      "lang": "English",
-      "image": "https://cf.cdn.uplynk.com/ausw2/slices/d51/ab537de11df9456cb23cbc1d7e732de9/d51359cce283489b881e340f008ba5b5/poster_838f5c4f649b4d4abc949200dc095c94.png",
-      "date": "2026-12-12T01:30:00.000Z",
-      "lat": 38.558,
-      "lng": -94.924
-    },
-    {
-      "title": "Distractions from war in Iran contributed to mid - air collision at Idaho air show",
-      "url": "https://www.ktvh.com/scripps-news-investigates/aftermath/military-report-finds-distractions-from-war-in-iran-contributed-to-mid-air-collision-at-idaho-air-show",
-      "domain": "ktvh.com",
-      "country": "United States",
-      "topic": "Top",
-      "lang": "English",
-      "image": "https://ewscripps.brightspotcdn.com/80/9b/56a9fa6e4ab6a22c33e0eaae9e85/screenshot-2026-12-11-at-2-58-41-pm.png",
-      "date": "2026-12-12T01:30:00.000Z",
-      "lat": 38.114,
-      "lng": -97.096
-    },
-    {
-      "title": "Gold Reserve Announces Legal Action Against UAE - Owned Company , International Resources , to Defend Its Interest in Siembra Minera",
-      "url": "https://nationalpost.com/press-releases/business-wire/gold-reserve-announces-legal-action-against-uae-owned-company-international-resources-to-defend-its-interest-in-siembra-minera/",
-      "domain": "nationalpost.com",
-      "country": "Canada",
-      "topic": "Top",
-      "lang": "English",
-      "image": "https://cts.businesswire.com/ct/CT?id=bwnews&sty=20261211287466r1&sid=cnpm5&distro=ftp",
-      "date": "2026-12-12T01:30:00.000Z",
-      "lat": 61.746,
-      "lng": -92.864
-    },
-    {
-      "title": "Alvarez held on $1 million bond in fatal Springdale shooting | Northwest Arkansas Democrat - Gazette",
-      "url": "https://www.nwaonline.com/news/2026/dec/11/alvarez-held-on-1-million-bond-in-fatal/",
-      "domain": "nwaonline.com",
-      "country": "United States",
-      "topic": "Top",
-      "lang": "English",
-      "image": "https://wehco.media.clients.ellingtoncms.com/imports/adg/photos/214253057_Jesse-Alvarez-rgb_t1200.jpg?57a0c2296240c280e9492005c3cad63e7cbe80f4",
-      "date": "2026-12-12T01:30:00.000Z",
-      "lat": 38.558,
-      "lng": -94.948
-    },
-    {
-      "title": "University of Tokyo Misses Out on Elite Research Status",
-      "url": "https://newsonjapan.com/article/151709.php",
-      "domain": "newsonjapan.com",
-      "country": "Japan",
-      "topic": "Top",
-      "lang": "English",
-      "image": "",
-      "date": "2026-12-12T01:30:00.000Z",
-      "lat": 37.008,
-      "lng": 135.834
-    },
-    {
-      "title": "Enbridge Inc . and Westcoast Energy Inc . Announce Noteholder Approval of Proposed Debt Exchange Transaction",
-      "url": "https://nationalpost.com/press-releases/pr-newswire/enbridge-inc-and-westcoast-energy-inc-announce-noteholder-approval-of-proposed-debt-exchange-transaction/",
-      "domain": "nationalpost.com",
-      "country": "Canada",
-      "topic": "Top",
-      "lang": "English",
-      "image": "",
-      "date": "2026-12-12T01:30:00.000Z",
-      "lat": 60.036,
-      "lng": -94.49
-    },
-    {
-      "title": "Galaxy Z Fold 8 NPU Runs a 35B AI Model : Reality Check",
-      "url": "https://memeburn.com/galaxy-z-fold-8-npu-qwen4/",
-      "domain": "memeburn.com",
-      "country": "South Africa",
-      "topic": "Top",
-      "lang": "English",
-      "image": "https://memeburn.com/wp-content/uploads/2026/12/A-35-Billion-Parameter-AI-Model-Running-on-a-Galaxy-Z-Fold-8-The-6GB-Squeeze-Is-the-Real-Story.jpg",
-      "date": "2026-12-12T01:30:00.000Z",
-      "lat": -32,
-      "lng": 22.77
-    },
-    {
-      "title": "Mt . Hood Meadows , Timberline opening ski season Saturday after winter storm brings snow",
-      "url": "https://kpic.com/news/local/mt-hood-meadows-timberline-opening-ski-season-saturday-after-winter-storm-brings-snow-snowfall-ski-snowboard-lifts-status-open-day-government-camp-oregon",
-      "domain": "kpic.com",
-      "country": "United States",
-      "topic": "Top",
-      "lang": "English",
-      "image": "https://kpic.com/resources/media2/16x9/1280/1320/center/90/c3c82786-38bc-4eb7-8a56-6276816a1984-SnowatMt.HoodMeadowsonDecember112026ImageCourtesyMtHoodMeadows.png",
-      "date": "2026-12-12T01:30:00.000Z",
-      "lat": 35.252,
-      "lng": -97.774
-    },
-    {
-      "title": "Jake Paul puts $1 million on Anthony Joshua for huge Tyson Fury match",
-      "url": "https://nypost.com/2026/12/11/betting/jake-paul-puts-1-million-on-anthony-joshua-for-huge-tyson-fury-match/",
-      "domain": "nypost.com",
-      "country": "United States",
-      "topic": "Top",
-      "lang": "English",
-      "image": "https://nypost.com/wp-content/uploads/sites/2/2026/12/newspress-collage-zon1f65bl-1797038071553.jpg?quality=75&strip=all&1797020178",
-      "date": "2026-12-12T01:30:00.000Z",
-      "lat": 37.616,
-      "lng": -97.87
-    },
-    {
-      "title": "Tiverton honours Wally Burke for 60 years of community service",
-      "url": "https://www.midweekherald.co.uk/news/26812326.tiverton-honours-wally-burke-60-years-community-service/",
-      "domain": "midweekherald.co.uk",
-      "country": "United Kingdom",
-      "topic": "Top",
-      "lang": "English",
-      "image": "https://www.midweekherald.co.uk/resources/images/21835071.jpg?type=og-image",
-      "date": "2026-12-12T01:30:00.000Z",
-      "lat": 55.254,
-      "lng": 0.34
-    },
-    {
-      "title": "John Lennon Son Julian Reveals Pain of Barely Knowing His Own Dad",
-      "url": "https://radaronline.com/p/john-lennon-son-julian-lennon-reveals-distant-father-relationship/",
-      "domain": "radaronline.com",
-      "country": "United States",
-      "topic": "Top",
-      "lang": "English",
-      "image": "https://media.radaronline.com/brand-img/HZsTdKH7q/1200x628/exclusive-john-lennons-son-barely-knew-beatle-his-pain-revealed-on-anniversary-of-dads-assassination-1796916111545.jpg",
-      "date": "2026-12-12T01:30:00.000Z",
-      "lat": 37.928,
-      "lng": -97.906
-    },
-    {
-      "title": "Quote of the Day From the Bhagavad Gita , December 12 , 2026 : Why Kind Speech Is a Sign of Inner Strength",
-      "url": "https://timesofindia.indiatimes.com/astrology/horoscope/quote-of-the-day-from-the-bhagavad-gita-december-12-2026-why-kind-speech-is-a-sign-of-inner-strength/articleshow/136586917.cms",
-      "domain": "timesofindia.indiatimes.com",
-      "country": "India",
-      "topic": "Top",
-      "lang": "English",
-      "image": "https://static.toiimg.com/thumb/msid-136586928,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-      "date": "2026-12-12T01:30:00.000Z",
-      "lat": 20.96,
-      "lng": 75.68
-    },
-    {
-      "title": "Jelly Roll Makes Tearful Confession About Gaining Weight Again",
-      "url": "https://radaronline.com/p/jelly-roll-gains-weight-tearful-confession-pounds/",
-      "domain": "radaronline.com",
-      "country": "United States",
-      "topic": "Top",
-      "lang": "English",
-      "image": "https://media.radaronline.com/brand-img/tAgKyYUZb/1200x628/jelly-roll-gaining-weight-again-1797026361451.jpg",
-      "date": "2026-12-12T01:30:00.000Z",
-      "lat": 36.734,
-      "lng": -94.18
-    },
-    {
-      "title": "Wale Gower Peninsula was believed to have lost its hazel dormice ; six months of footprint tracking revealed three previously unknown sites",
-      "url": "https://timesofindia.indiatimes.com/science/wildlife/wales-gower-peninsula-was-believed-to-have-lost-its-hazel-dormice-six-months-of-footprint-tracking-revealed-three-previously-unknown-sites/articleshow/136624536.cms",
-      "domain": "timesofindia.indiatimes.com",
-      "country": "India",
-      "topic": "Top",
-      "lang": "English",
-      "image": "https://static.toiimg.com/thumb/msid-136624882,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-      "date": "2026-12-12T01:30:00.000Z",
-      "lat": 19.49,
-      "lng": 79.13
-    },
-    {
-      "title": "Ludacris , Davido , and Organized Noize Lead 2027 Black Music & Entertainment Walk of Fame Class",
-      "url": "https://hotaugusta.com/2026/12/11/ludacris-davido-and-organized-noize-lead-2027-black-music-entertainment-walk-of-fame-class/",
-      "domain": "hotaugusta.com",
-      "country": "United States",
-      "topic": "Top",
-      "lang": "English",
-      "image": "https://hotaugusta.com/uploads/2026/12/GettyImages-2308931134-e1797022813373.jpg?auto=webp",
-      "date": "2026-12-12T01:30:00.000Z",
-      "lat": 39.86,
-      "lng": -96.688
-    },
-    {
-      "title": "Boone County gets $439K from the state for wastewater treatment system upgrades",
-      "url": "https://www.kbia.org/missouri-news/2026-12-11/boone-county-gets-439k-from-the-state-for-wastewater-treatment-system-upgrades",
-      "domain": "kbia.org",
-      "country": "United States",
-      "topic": "Top",
-      "lang": "English",
-      "image": "https://npr-brightspot.s3.amazonaws.com/24/3f/c0d244c4401bbcf8f2acda987c09/luis-tosta-svecm5kf-ho-unsplash.jpg",
-      "date": "2026-12-12T01:30:00.000Z",
-      "lat": 40.166,
-      "lng": -98.284
-    },
-    {
-      "title": "Justin Timberlake Finally Speaks Out On Britney Spear Memoir",
-      "url": "https://hits961.iheart.com/content/2026-12-11-justin-timberlake-finally-speaks-out-on-britney-spears-memoir/",
-      "domain": "hits961.iheart.com",
-      "country": "United States",
-      "topic": "Top",
-      "lang": "English",
-      "image": "https://i.iheart.com/v3/re/new_assets/6b1c4aa91887f17e29a54ba1?ops=gravity(%22north%22),fit(1200,675),quality(65)",
-      "date": "2026-12-12T01:30:00.000Z",
-      "lat": 35.72,
-      "lng": -99.49
-    },
-    {
-      "title": "Man dies after shooting in Oakland",
-      "url": "https://www.nbcbayarea.com/news/local/shooting-oakland-man-dies/4190299/",
-      "domain": "nbcbayarea.com",
-      "country": "United States",
-      "topic": "Top",
-      "lang": "English",
-      "image": "https://media.nbcbayarea.com/2019/09/OaklandPoliceCar.PNG",
-      "date": "2026-12-12T01:30:00.000Z",
-      "lat": 35.192,
-      "lng": -98.002
-    },
-    {
-      "title": "Total Metals Announces Closing of First Tranche of Non - Brokered Private Placement",
-      "url": "https://www.stratfordbeaconherald.com/press-releases/globe-newswire/total-metals-announces-closing-of-first-tranche-of-non-brokered-private-placement/",
-      "domain": "stratfordbeaconherald.com",
-      "country": "Canada",
-      "topic": "Top",
-      "lang": "English",
-      "image": "https://www.globenewswire.com/newsroom/ti?nf=OTg5NDgzMyM4MDEyOTQ0IzIzMjUyOTU=",
-      "date": "2026-12-12T01:30:00.000Z",
-      "lat": 59.562,
-      "lng": -94.406
-    },
-    {
-      "title": "Wake Forest player discredits  100 % false  Jake Dickert report",
-      "url": "https://awfulannouncing.com/espn/wake-forest-player-pushes-back-on-pete-thamels-jake-dickert-reporting.html",
-      "domain": "awfulannouncing.com",
-      "country": "United States",
-      "topic": "Top",
-      "lang": "English",
-      "image": "https://cdn1.thecomeback.com/wp-content/uploads/sites/94/2026/12/Untitled-design-26.jpg",
-      "date": "2026-12-12T01:30:00.000Z",
-      "lat": 40.748,
-      "lng": -98.728
-    },
-    {
-      "title": "Canola prices poised for spring highs , canary seed outlook cautiously optimistic",
-      "url": "https://www.gx94radio.com/2026/12/11/canola-prices-poised-for-spring-highs-canary-seed-outlook-cautiously-optimistic/",
-      "domain": "gx94radio.com",
-      "country": "Canada",
-      "topic": "Top",
-      "lang": "English",
-      "image": "https://www.vmcdn.ca/f/files/sasktoday/images/farmphotosca/canary-seed-crop-2.jpg;w=960",
-      "date": "2026-12-12T01:30:00.000Z",
-      "lat": 61.842,
-      "lng": -92.36
-    },
-    {
-      "title": "Farm optimism takes hit : survey – Winnipeg Free Press",
-      "url": "https://www.winnipegfreepress.com/business/2026/12/11/farm-optimism-takes-hit-survey",
-      "domain": "winnipegfreepress.com",
-      "country": "Canada",
-      "topic": "Top",
-      "lang": "English",
-      "image": "",
-      "date": "2026-12-12T01:30:00.000Z",
-      "lat": 57.882,
-      "lng": -94.766
-    },
-    {
-      "title": "Indiana news roundup : Volleyball NCAA run , field conditions at BYU , and more",
-      "url": "https://hoosierstateofmind.com/indiana-news-roundup-volleyball-s-ncaa-run-field-conditions-at-byu-and-more-01m9jyn0da14",
-      "domain": "hoosierstateofmind.com",
-      "country": "United States",
-      "topic": "Top",
-      "lang": "English",
-      "image": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_33,w_3260,h_1833/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/152/01m9jyrdfgmsv9v3vaj3.jpg",
-      "date": "2026-12-12T01:30:00.000Z",
-      "lat": 39.068,
-      "lng": -95.392
-    },
-    {
-      "title": "Quantum BioPharma Announces Repayment of Secured Convertible Debentures and Termination of Private Placement",
-      "url": "https://nationalpost.com/press-releases/globe-newswire/quantum-biopharma-announces-repayment-of-secured-convertible-debentures-and-termination-of-private-placement/",
-      "domain": "nationalpost.com",
-      "country": "Canada",
-      "topic": "Top",
-      "lang": "English",
-      "image": "https://www.globenewswire.com/newsroom/ti?nf=OTg5NDgzNCM4MDEyOTc3IzIyOTY2NjI=",
-      "date": "2026-12-12T01:30:00.000Z",
-      "lat": 59.676,
-      "lng": -96.644
-    },
-    {
-      "title": "Ex - student charged with posting fake photo of gunman during swatting call at Quinnipiac University",
-      "url": "https://www.wboc.com/news/national/ex-student-charged-with-posting-fake-photo-of-gunman-during-swatting-call-at-quinnipiac-university/article_93f6d7b3-bb5f-5ff8-a697-a0b405e0bf99.html",
-      "domain": "wboc.com",
-      "country": "United States",
-      "topic": "Top",
-      "lang": "English",
-      "image": "https://bloximages.newyork1.vip.townnews.com/wboc.com/content/tncms/assets/v3/editorial/f/96/f96120a4-3c54-5b8e-ac13-1e4f3bcf88e1/6b1c57deaabe2.image.jpg?crop=1760%2C924%2C0%2C126",
-      "date": "2026-12-12T01:30:00.000Z",
-      "lat": 37.016,
-      "lng": -97.216
-    },
-    {
-      "title": "Body found at God Thumb in Lincoln City identified as missing man Cyrus Buccholz",
-      "url": "https://kpic.com/news/local/investigation-continues-after-missing-sheridan-man-identified-on-lincoln-city-coast",
-      "domain": "kpic.com",
-      "country": "United States",
-      "topic": "Top",
-      "lang": "English",
-      "image": "https://kpic.com/resources/media2/16x9/1280/1320/center/90/822fde18-d9e8-4af4-a62a-b1e3a979306c-WARNING_33.png",
-      "date": "2026-12-12T01:30:00.000Z",
-      "lat": 37.118,
-      "lng": -99.208
-    },
-    {
-      "title": "It Ask Dr . Nurse Mama Friday : The Prince of Peace and Your Family Holiday Stress",
-      "url": "https://afr.net:443/podcasts/the-dr-nurse-mama-show-with-jessica-peck/2026/december/its-ask-dr-nurse-mama-friday-the-prince-of-peace-and-your-family-s-holiday-stress/",
-      "domain": "afr.net",
-      "country": "United States",
-      "topic": "Top",
-      "lang": "English",
-      "image": "https://afr.net/media/0h4grf3k/tdnms-1200x630.png",
-      "date": "2026-12-12T01:30:00.000Z",
-      "lat": 38.768,
-      "lng": -99.694
-    },
-    {
-      "title": "Gold Reserve Announces Legal Action Against UAE - Owned Company , International Resources , to Defend Its Interest in Siembra Minera",
-      "url": "https://www.stratfordbeaconherald.com/press-releases/business-wire/gold-reserve-announces-legal-action-against-uae-owned-company-international-resources-to-defend-its-interest-in-siembra-minera/",
-      "domain": "stratfordbeaconherald.com",
-      "country": "Canada",
-      "topic": "Top",
-      "lang": "English",
-      "image": "https://cts.businesswire.com/ct/CT?id=bwnews&sty=20261211287466r1&sid=cnpm5&distro=ftp",
-      "date": "2026-12-12T01:30:00.000Z",
-      "lat": 60.354,
-      "lng": -95.918
-    },
-    {
-      "title": "What happened to all 17 driver safety reform bills in the California Legislature",
-      "url": "https://www.capradio.org/articles/2026/12/11/what-happened-to-all-17-driver-safety-reform-bills-in-the-california-legislature/",
-      "domain": "capradio.org",
-      "country": "United States",
-      "topic": "Top",
-      "lang": "English",
-      "image": "https://www.capradio.org/media/12284455/121126_dui-bills-presser-p.jpg",
-      "date": "2026-12-12T01:30:00.000Z",
-      "lat": 36.926,
-      "lng": -96.976
-    },
-    {
-      "title": "New terminal sire index targets efficiency and emissions",
-      "url": "https://www.fwi.co.uk/livestock/livestock-breeding/new-terminal-sire-index-targets-efficiency-and-emissions",
-      "domain": "fwi.co.uk",
-      "country": "United Kingdom",
-      "topic": "Top",
-      "lang": "English",
-      "image": "https://stmaaprodfwsite.blob.core.windows.net/assets/sites/1/2026/12/101226_sheep-in-field_c_Tim_Scrivener_1511015-35249-1024x577.jpg",
-      "date": "2026-12-12T01:30:00.000Z",
-      "lat": 53.97,
-      "lng": -1.628
-    },
-    {
-      "title": "Netflix  twisty - turny  murder mystery series gets disappointing update on its future",
-      "url": "https://www.digitalspy.com/tv/ustv/a74680931/netflix-perfect-couple-disappointing-update-season-2/",
-      "domain": "digitalspy.com",
-      "country": "United Kingdom",
-      "topic": "Top",
-      "lang": "English",
-      "image": "https://hips.hearstapps.com/hmg-prod/images/nicole-kidman-the-perfect-couple-669004bd460dd.jpg?crop=0.834xw:0.626xh;0.0896xw,0.0562xh",
-      "date": "2026-12-12T01:30:00.000Z",
-      "lat": 53.088,
-      "lng": -0.518
-    },
-    {
-      "title": "Meuser tells journalist to  drop dead  during heated Capitol exchange",
-      "url": "https://www.standardspeaker.com/2026/12/11/meuser-tells-journalist-to-drop-dead-during-heated-capitol-exchange/",
-      "domain": "standardspeaker.com",
-      "country": "United States",
-      "topic": "Top",
-      "lang": "English",
-      "image": "https://www.standardspeaker.com/wp-content/uploads/2026/12/CVC-L-MEUSER-1213.jpg",
-      "date": "2026-12-12T01:30:00.000Z",
-      "lat": 40.376,
-      "lng": -94.924
-    },
-    {
-      "title": "BBC New Sean Dilley provides health update after  horrible  operation",
-      "url": "https://www.digitalspy.com/tv/a74681074/sean-dilley-operation-eyes/",
-      "domain": "digitalspy.com",
-      "country": "United Kingdom",
-      "topic": "Top",
-      "lang": "English",
-      "image": "https://hips.hearstapps.com/hmg-prod/images/c365104e-a5f7-40db-97eb-f8d120c19d2f.jpg?crop=0.878xw:0.781xh;0.122xw,0.0824xh",
-      "date": "2026-12-12T01:30:00.000Z",
-      "lat": 56.676,
-      "lng": -3.158
-    },
-    {
-      "title": "New Hampshire Woman Receives Surprise Help With Breakfast Bill",
-      "url": "https://wokq.com/tuckers-newington-random-act-kindness-2026/",
-      "domain": "wokq.com",
-      "country": "United States",
-      "topic": "Top",
-      "lang": "English",
-      "image": "https://townsquare.media/site/701/files/2026/12/attachment-554910449_18363131932154579_6514601769379382350_n.jpg?&q=75&format=natural",
-      "date": "2026-12-12T01:30:00.000Z",
-      "lat": 37.22,
-      "lng": -97.948
-    },
-    {
-      "title": "Oversight Committee discusses winter shelter , noise ordinance | News",
-      "url": "https://www.oudaily.com/news/city-oversight-committee-discusses-winter-shelter-noise-ordinance/article_c01ded50-53a1-4c77-b53f-553c76e2d07d.html",
-      "domain": "oudaily.com",
-      "country": "United States",
-      "topic": "Top",
-      "lang": "English",
-      "image": "https://bloximages.newyork1.vip.townnews.com/oudaily.com/content/tncms/assets/v3/editorial/0/67/0677890c-f47a-11ef-9207-1367edf4e1fe/67bf6f0055198.image.jpg?crop=1763%2C926%2C0%2C124",
-      "date": "2026-12-12T01:30:00.000Z",
-      "lat": 35.36,
-      "lng": -95.68
-    },
-    {
-      "title": "Mitsubishi Power Breaks Ground on New Houston Service & Training Center to Support Growing Power Generation Fleet",
-      "url": "https://nationalpost.com/press-releases/business-wire/mitsubishi-power-breaks-ground-on-new-houston-service-training-center-to-support-growing-power-generation-fleet/",
-      "domain": "nationalpost.com",
-      "country": "Canada",
-      "topic": "Top",
-      "lang": "English",
-      "image": "https://nationalpost.com/wp-content/uploads/sites/2/2026/12/bw20261211090247_r6_0546.jpeg",
-      "date": "2026-12-12T01:30:00.000Z",
-      "lat": 57.18,
-      "lng": -95.714
-    },
-    {
-      "title": "Meuser tells journalist to  drop dead  during heated Capitol exchange",
-      "url": "https://www.citizensvoice.com/2026/12/11/meuser-tells-journalist-to-drop-dead-during-heated-capitol-exchange/",
-      "domain": "citizensvoice.com",
-      "country": "United States",
-      "topic": "Top",
-      "lang": "English",
-      "image": "https://www.citizensvoice.com/wp-content/uploads/2026/12/CVC-L-MEUSER-1213.jpg",
-      "date": "2026-12-12T01:30:00.000Z",
-      "lat": 39.002,
-      "lng": -98.59
-    },
-    {
-      "title": "Armed Fantasia Is Looking for a New Publisher After 505 Games Pulls Out",
-      "url": "https://powerupgaming.co.uk/2026/12/12/armed-fantasia-new-publisher-505-games/",
-      "domain": "powerupgaming.co.uk",
-      "country": "United Kingdom",
-      "topic": "Top",
-      "lang": "English",
-      "image": "https://powerupgaming.co.uk/wp-content/uploads/armed-fantasia_key-art.jpg",
-      "date": "2026-12-12T01:30:00.000Z",
-      "lat": 53.856,
-      "lng": -4.01
-    },
-    {
-      "title": "Flyway Commercial Park breaks ground on 43 - acre project near Helena airport",
-      "url": "https://www.ktvh.com/news/flyway-commercial-park-breaks-ground-on-43-acre-development-near-helena-airport",
-      "domain": "ktvh.com",
-      "country": "United States",
-      "topic": "Top",
-      "lang": "English",
-      "image": "http://ewscripps-brightspot.s3.amazonaws.com/27/91/4f129f0e49be8bee2cf3581628eb/mt-helena.jpg",
-      "date": "2026-12-12T01:30:00.000Z",
-      "lat": 38.132,
-      "lng": -99.424
-    },
-    {
-      "title": "Justin Timberlake Finally Speaks Out On Britney Spear Memoir",
-      "url": "https://wnok.iheart.com/content/2026-12-11-justin-timberlake-finally-speaks-out-on-britney-spears-memoir/",
-      "domain": "wnok.iheart.com",
-      "country": "United States",
-      "topic": "Top",
-      "lang": "English",
-      "image": "https://i.iheart.com/v3/re/new_assets/6b1c4aa91887f17e29a54ba1?ops=gravity(%22north%22),fit(1200,675),quality(65)",
-      "date": "2026-12-12T01:30:00.000Z",
-      "lat": 35.15,
-      "lng": -94.198
-    },
-    {
-      "title": "UPDATE : Could James Gunn Return To Direct Superman 3 Despite Recently Being Fired As DC Studios Co - CEO ? ",
-      "url": "https://comicbookmovie.com/superman/update-could-james-gunn-return-to-direct-superman-3-despite-recently-being-fired-as-dc-studios-co-ceo-a231466",
-      "domain": "comicbookmovie.com",
-      "country": "United States",
-      "topic": "Top",
-      "lang": "English",
-      "image": "https://comicbookmovie.com/images/articles/banners/update-could-james-gunn-return-to-direct-superman-3-despite-recently-being-fired-as-dc-studios-co-ceo-ab231466.jpg",
-      "date": "2026-12-12T01:30:00.000Z",
-      "lat": 36.35,
-      "lng": -98.32
-    },
-    {
-      "title": "Ethel Caterham , world oldest person , dies aged 117",
-      "url": "https://www.examiner.com.au/story/9407842/ethel-caterham-worlds-oldest-person-dies-aged-117/",
-      "domain": "examiner.com.au",
-      "country": "Australia",
-      "topic": "Top",
-      "lang": "English",
-      "image": "https://www.examiner.com.au/images/transform/v1/crop/frm/silverstone-feed-data/dfbe1609-047f-4dd8-a9eb-dab17d4ccd79.jpg/r0_90_800_510_w1200_h630_fmax.jpg",
-      "date": "2026-12-12T01:30:00.000Z",
-      "lat": -27.78,
-      "lng": 135.496
-    },
-    {
-      "title": "Vehicle fire shuts down I - 90 East at the height of rush hour in Cleveland",
-      "url": "https://www.cleveland19.com/2026/12/12/vehicle-fire-shuts-down-i-90-east-height-rush-hour-cleveland/",
-      "domain": "cleveland19.com",
-      "country": "United States",
-      "topic": "Top",
-      "lang": "English",
-      "image": "https://gray-woio-prod.gtv-cdn.com/resizer/v2/4S6LHJEQMZFJ5EZKRSXWO3I5IU.png?auth=368fbb1dcafccb303ab16e1b38b99d28d68798200fcab43eb4fd69f9e5ff4dc9&smart=true",
-      "date": "2026-12-12T01:30:00.000Z",
-      "lat": 35,
-      "lng": -94.75
+      "lat": 40.01,
+      "lng": -98.932
     },
     {
       "title": "Could California Pull the Plug on AI ? Gavin Newsom Signs New Executive Order",
@@ -1133,6 +317,18 @@
       "lng": -97.558
     },
     {
+      "title": "In election focused on affordability , voters in this California city doubled a soda tax",
+      "url": "https://www.capradio.org/articles/2026/12/11/in-election-focused-on-affordability-voters-in-this-california-city-doubled-a-soda-tax/",
+      "domain": "capradio.org",
+      "country": "United States",
+      "topic": "Politics",
+      "lang": "English",
+      "image": "https://www.capradio.org/media/12284461/121126-sodatax-p.jpg",
+      "date": "2026-12-12T01:30:00.000Z",
+      "lat": 38.228,
+      "lng": -97.528
+    },
+    {
       "title": "Bryant told to  urgently review  decision against pulling of Stormont Brake",
       "url": "https://www.bordertelegraph.com/news/national/26812444.bryant-told-urgently-review-decision-pulling-stormont-brake/",
       "domain": "bordertelegraph.com",
@@ -1157,6 +353,18 @@
       "lng": -99.28
     },
     {
+      "title": "Tech stocks stage mild recovery Friday , Nasdaq notches up 254 points",
+      "url": "http://www.newyorktelegraph.com/news/279498587/tech-stocks-stage-mild-recovery-friday-nasdaq-notches-up-254-points",
+      "domain": "newyorktelegraph.com",
+      "country": "United States",
+      "topic": "Politics",
+      "lang": "English",
+      "image": "https://chitra-api.kreatio.com/api/v1/wps/5e9048d/05167be7-991f-4c9c-90f1-9cda9360200c/3/Wall-st-pic-600x315.jpg",
+      "date": "2026-12-12T01:30:00.000Z",
+      "lat": 37.406,
+      "lng": -95.53
+    },
+    {
       "title": "Bryant told to  urgently review  decision against pulling of Stormont Brake",
       "url": "https://www.darlingtonandstocktontimes.co.uk/news/national/26812444.bryant-told-urgently-review-decision-pulling-stormont-brake/",
       "domain": "darlingtonandstocktontimes.co.uk",
@@ -1167,6 +375,18 @@
       "date": "2026-12-12T01:30:00.000Z",
       "lat": 54.87,
       "lng": -4.142
+    },
+    {
+      "title": "Catch Me Up : Why airports are breaking",
+      "url": "https://www.ktvh.com/shows/catch-me-up/catch-me-up-why-airports-are-breaking",
+      "domain": "ktvh.com",
+      "country": "United States",
+      "topic": "Politics",
+      "lang": "English",
+      "image": "https://ewscripps.brightspotcdn.com/f5/6a/6b3301d34f2a9a7f4b59892c7531/maxresdefault-19.jpg",
+      "date": "2026-12-12T01:30:00.000Z",
+      "lat": 38.306,
+      "lng": -98.026
     },
     {
       "title": "At 50 , Polar Star Heads South for Record Antarctic Mission as U . S . Awaits New Icebreakers",
@@ -1215,6 +435,18 @@
       "date": "2026-12-12T01:30:00.000Z",
       "lat": 22.4,
       "lng": 78.254
+    },
+    {
+      "title": "Tech stocks stage mild recovery Friday , Nasdaq notches up 254 points",
+      "url": "http://www.bostonstar.com/news/279498587/tech-stocks-stage-mild-recovery-friday-nasdaq-notches-up-254-points",
+      "domain": "bostonstar.com",
+      "country": "United States",
+      "topic": "Politics",
+      "lang": "English",
+      "image": "https://chitra-api.kreatio.com/api/v1/wps/5e9048d/05167be7-991f-4c9c-90f1-9cda9360200c/3/Wall-st-pic-600x315.jpg",
+      "date": "2026-12-12T01:30:00.000Z",
+      "lat": 36.938,
+      "lng": -94.498
     },
     {
       "title": "For nine days , millions of Americans have been locked out of their retirement accounts",
@@ -1277,6 +509,30 @@
       "lng": 139.224
     },
     {
+      "title": "Medi - Cal is changing in 2027 . 5 things you need to know about the new rules",
+      "url": "https://www.capradio.org/articles/2026/12/11/medi-cal-is-changing-in-2027-5-things-you-need-to-know-about-the-new-rules/",
+      "domain": "capradio.org",
+      "country": "United States",
+      "topic": "Politics",
+      "lang": "English",
+      "image": "https://www.capradio.org/media/12284458/121126_nurse_p.jpg",
+      "date": "2026-12-12T01:30:00.000Z",
+      "lat": 36.878,
+      "lng": -98.014
+    },
+    {
+      "title": "No verdict yet in Sheng Thao corruption trial – NBC Bay Area",
+      "url": "https://www.nbcbayarea.com/news/local/sheng-thao-corruption-trial-jury-deliberations-continue/4190271/",
+      "domain": "nbcbayarea.com",
+      "country": "United States",
+      "topic": "Politics",
+      "lang": "English",
+      "image": "https://media.nbcbayarea.com/2026/12/Thao-Defendants.png",
+      "date": "2026-12-12T01:30:00.000Z",
+      "lat": 38.966,
+      "lng": -96.124
+    },
+    {
       "title": "  The View  Calls Out UFC CEO for Criticizing Knick Refusal to Visit WH",
       "url": "https://radaronline.com/p/the-view-hosts-dana-white-criticized-ny-knicks-refusal-visit-white-house/",
       "domain": "radaronline.com",
@@ -1299,6 +555,18 @@
       "date": "2026-12-12T01:30:00.000Z",
       "lat": 4.768,
       "lng": 115.194
+    },
+    {
+      "title": "  We believe this was a targeted attack  says Milwaukee Police Chief",
+      "url": "https://www.koaa.com/us-news/crime/police-respond-to-milwaukee-islamic-center-shooting-multiple-victims-possible",
+      "domain": "koaa.com",
+      "country": "United States",
+      "topic": "Politics",
+      "lang": "English",
+      "image": "https://ewscripps.brightspotcdn.com/36/88/7117333c4200a0b1ef142de9a009/screenshot-2026-12-11-at-1-25-44-pm.png",
+      "date": "2026-12-12T01:30:00.000Z",
+      "lat": 38.552,
+      "lng": -99.286
     },
     {
       "title": "Israel new prime minister faces test of repairing ties with Washington",
@@ -1337,6 +605,18 @@
       "lng": -97.012
     },
     {
+      "title": "Catch Me Up : Why airports are breaking",
+      "url": "https://www.koaa.com/shows/catch-me-up/catch-me-up-why-airports-are-breaking",
+      "domain": "koaa.com",
+      "country": "United States",
+      "topic": "Politics",
+      "lang": "English",
+      "image": "https://ewscripps.brightspotcdn.com/f5/6a/6b3301d34f2a9a7f4b59892c7531/maxresdefault-19.jpg",
+      "date": "2026-12-12T01:30:00.000Z",
+      "lat": 40.772,
+      "lng": -99.478
+    },
+    {
       "title": "Karnataka Minister opposes non - academic duties for teachers ; private schools object to Census deployment",
       "url": "https://www.thehindu.com/news/national/karnataka/karnataka-minister-opposes-non-academic-duties-for-teachers-private-schools-object-to-census-deployment/article71804107.ece",
       "domain": "thehindu.com",
@@ -1361,6 +641,18 @@
       "lng": -97.174
     },
     {
+      "title": "Gold Reserve Announces Legal Action Against UAE - Owned Company , International Resources , to Defend Its Interest in Siembra Minera",
+      "url": "https://nationalpost.com/press-releases/business-wire/gold-reserve-announces-legal-action-against-uae-owned-company-international-resources-to-defend-its-interest-in-siembra-minera/",
+      "domain": "nationalpost.com",
+      "country": "Canada",
+      "topic": "Politics",
+      "lang": "English",
+      "image": "https://cts.businesswire.com/ct/CT?id=bwnews&sty=20261211287466r1&sid=cnpm5&distro=ftp",
+      "date": "2026-12-12T01:30:00.000Z",
+      "lat": 61.746,
+      "lng": -92.864
+    },
+    {
       "title": "GPS gets 29 - seat headstart , but bigger test lies ahead",
       "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/12/gps-gets-29-seat-headstart-but-bigger-test-lies-ahead",
       "domain": "freemalaysiatoday.com",
@@ -1383,6 +675,18 @@
       "date": "2026-12-12T01:30:00.000Z",
       "lat": 18.08,
       "lng": 76.928
+    },
+    {
+      "title": "University of Tokyo Misses Out on Elite Research Status",
+      "url": "https://newsonjapan.com/article/151709.php",
+      "domain": "newsonjapan.com",
+      "country": "Japan",
+      "topic": "Politics",
+      "lang": "English",
+      "image": "",
+      "date": "2026-12-12T01:30:00.000Z",
+      "lat": 37.008,
+      "lng": 135.834
     },
     {
       "title": "Ron Howard testifies in Congress why  Andy Griffith Show  wouldnt film in America today",
@@ -1505,6 +809,18 @@
       "lng": -95.488
     },
     {
+      "title": "Farm optimism takes hit : survey – Winnipeg Free Press",
+      "url": "https://www.winnipegfreepress.com/business/2026/12/11/farm-optimism-takes-hit-survey",
+      "domain": "winnipegfreepress.com",
+      "country": "Canada",
+      "topic": "Politics",
+      "lang": "English",
+      "image": "",
+      "date": "2026-12-12T01:30:00.000Z",
+      "lat": 57.882,
+      "lng": -94.766
+    },
+    {
       "title": "NTD Evening News Full Broadcast ( Dec . 11 ) ",
       "url": "https://www.theepochtimes.com/epochtv/ntd-evening-news-full-broadcast-dec-11-3-post-2-post-6135926",
       "domain": "theepochtimes.com",
@@ -1551,6 +867,18 @@
       "date": "2026-12-12T01:30:00.000Z",
       "lat": 61.134,
       "lng": -94.58
+    },
+    {
+      "title": "Ex - student charged with posting fake photo of gunman during swatting call at Quinnipiac University",
+      "url": "https://www.wboc.com/news/national/ex-student-charged-with-posting-fake-photo-of-gunman-during-swatting-call-at-quinnipiac-university/article_93f6d7b3-bb5f-5ff8-a697-a0b405e0bf99.html",
+      "domain": "wboc.com",
+      "country": "United States",
+      "topic": "Politics",
+      "lang": "English",
+      "image": "https://bloximages.newyork1.vip.townnews.com/wboc.com/content/tncms/assets/v3/editorial/f/96/f96120a4-3c54-5b8e-ac13-1e4f3bcf88e1/6b1c57deaabe2.image.jpg?crop=1760%2C924%2C0%2C126",
+      "date": "2026-12-12T01:30:00.000Z",
+      "lat": 37.016,
+      "lng": -97.216
     },
     {
       "title": "Teenager kills one in  targeted attack  at mosque in Milwaukee",
@@ -1625,6 +953,18 @@
       "lng": -96.46
     },
     {
+      "title": "Accused suitcase murderer  bizarre  courtroom antics",
+      "url": "https://www.examiner.com.au/story/9407832/accused-suitcase-murderers-bizarre-courtroom-antics/",
+      "domain": "examiner.com.au",
+      "country": "Australia",
+      "topic": "Economy",
+      "lang": "English",
+      "image": "https://www.examiner.com.au/images/transform/v1/crop/frm/silverstone-feed-data/d9794283-1fda-4d31-a536-ec6f2591f8ff.jpg/r0_90_800_510_w1200_h630_fmax.jpg",
+      "date": "2026-12-12T01:30:00.000Z",
+      "lat": -29.574,
+      "lng": 135.928
+    },
+    {
       "title": "Europe 2026 Hemp Harvest : Nordic Hemp Offers Stability in a Challenging Year",
       "url": "http://www.bostonstar.com/news/279498584/europe-2026-hemp-harvest-nordic-hemp-offers-stability-in-a-challenging-year",
       "domain": "bostonstar.com",
@@ -1635,6 +975,18 @@
       "date": "2026-12-12T01:30:00.000Z",
       "lat": 36.032,
       "lng": -99.646
+    },
+    {
+      "title": "How Josh Downs Matched the Chief Standard in a Month",
+      "url": "https://www.si.com/nfl/chiefs/onsi/how-josh-downs-matched-the-chiefs-standard-in-a-month-01m9kpgxb4d4",
+      "domain": "si.com",
+      "country": "United States",
+      "topic": "Economy",
+      "lang": "English",
+      "image": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_0,w_7318,h_4116/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/arrowhead_report/01m9kq5kmwbct0b9dncj.jpg",
+      "date": "2026-12-12T01:30:00.000Z",
+      "lat": 40.358,
+      "lng": -98.722
     },
     {
       "title": "In Bihar , everyone feels the pinch of inflation",
@@ -1673,6 +1025,30 @@
       "lng": -96.046
     },
     {
+      "title": "Enbridge Inc . and Westcoast Energy Inc . Announce Noteholder Approval of Proposed Debt Exchange Transaction",
+      "url": "https://nationalpost.com/press-releases/pr-newswire/enbridge-inc-and-westcoast-energy-inc-announce-noteholder-approval-of-proposed-debt-exchange-transaction/",
+      "domain": "nationalpost.com",
+      "country": "Canada",
+      "topic": "Economy",
+      "lang": "English",
+      "image": "",
+      "date": "2026-12-12T01:30:00.000Z",
+      "lat": 60.036,
+      "lng": -94.49
+    },
+    {
+      "title": "Galaxy Z Fold 8 NPU Runs a 35B AI Model : Reality Check",
+      "url": "https://memeburn.com/galaxy-z-fold-8-npu-qwen4/",
+      "domain": "memeburn.com",
+      "country": "South Africa",
+      "topic": "Economy",
+      "lang": "English",
+      "image": "https://memeburn.com/wp-content/uploads/2026/12/A-35-Billion-Parameter-AI-Model-Running-on-a-Galaxy-Z-Fold-8-The-6GB-Squeeze-Is-the-Real-Story.jpg",
+      "date": "2026-12-12T01:30:00.000Z",
+      "lat": -32,
+      "lng": 22.77
+    },
+    {
       "title": "The newest court gray city is found on the fresh cellular app front side Boxing News - Boxing , UFC and MMA News , Fight Results , Schedule , Rankings , Videos and More",
       "url": "https://www.15rounds.com/2026/12/11/the-newest-court-gray-city-is-found-on-the-fresh-cellular-apps-front-side/",
       "domain": "15rounds.com",
@@ -1697,6 +1073,18 @@
       "lng": -96.992
     },
     {
+      "title": "Canola prices poised for spring highs , canary seed outlook cautiously optimistic",
+      "url": "https://www.gx94radio.com/2026/12/11/canola-prices-poised-for-spring-highs-canary-seed-outlook-cautiously-optimistic/",
+      "domain": "gx94radio.com",
+      "country": "Canada",
+      "topic": "Economy",
+      "lang": "English",
+      "image": "https://www.vmcdn.ca/f/files/sasktoday/images/farmphotosca/canary-seed-crop-2.jpg;w=960",
+      "date": "2026-12-12T01:30:00.000Z",
+      "lat": 61.842,
+      "lng": -92.36
+    },
+    {
       "title": "North Devon worker inspires inclusive employment pledges",
       "url": "https://www.midweekherald.co.uk/news/26812419.north-devon-worker-inspires-inclusive-employment-pledges/",
       "domain": "midweekherald.co.uk",
@@ -1719,6 +1107,18 @@
       "date": "2026-12-12T01:30:00.000Z",
       "lat": 61.164,
       "lng": -97.046
+    },
+    {
+      "title": "Gold Reserve Announces Legal Action Against UAE - Owned Company , International Resources , to Defend Its Interest in Siembra Minera",
+      "url": "https://www.stratfordbeaconherald.com/press-releases/business-wire/gold-reserve-announces-legal-action-against-uae-owned-company-international-resources-to-defend-its-interest-in-siembra-minera/",
+      "domain": "stratfordbeaconherald.com",
+      "country": "Canada",
+      "topic": "Economy",
+      "lang": "English",
+      "image": "https://cts.businesswire.com/ct/CT?id=bwnews&sty=20261211287466r1&sid=cnpm5&distro=ftp",
+      "date": "2026-12-12T01:30:00.000Z",
+      "lat": 60.354,
+      "lng": -95.918
     },
     {
       "title": "Qatar and Netherlands strengthen strategic partnership during Dutch royal state visit",
@@ -2081,258 +1481,6 @@
       "lng": 75.932
     },
     {
-      "title": "Weekend Guide to Holiday Events in Centre County : Victorian Christmas , Winter Glow ,  The Nutcracker  and More",
-      "url": "https://www.statecollege.com/articles/community/weekend-guide-to-holiday-events-in-centre-county-victorian-christmas-winters-glow-the-nutcracker-and-more/",
-      "domain": "statecollege.com",
-      "country": "United States",
-      "topic": "Technology",
-      "lang": "English",
-      "image": "https://www.statecollege.com/wp-content/uploads/2024/12/VictorianXmas-scaled.jpg",
-      "date": "2026-12-12T01:30:00.000Z",
-      "lat": 37.874,
-      "lng": -99.148
-    },
-    {
-      "title": "Malta traffic cameras belong to NDS , not Flock | News",
-      "url": "https://www.dailygazette.com/hv360/news/matlta-cameras-route-67-flock/article_db3aaf14-202f-4d4b-85f8-87f655b68405.html",
-      "domain": "dailygazette.com",
-      "country": "United States",
-      "topic": "Technology",
-      "lang": "English",
-      "image": "https://bloximages.chicago2.vip.townnews.com/dailygazette.com/content/tncms/assets/v3/editorial/d/dc/ddc7b43d-d7c4-409d-ad51-1d42243eda8d/6b1b197dd4ae5.image.jpg?crop=1823%2C957%2C0%2C89",
-      "date": "2026-12-12T01:30:00.000Z",
-      "lat": 36.944,
-      "lng": -96.874
-    },
-    {
-      "title": "What went down at the 2026 Game Awards : winners , nominees and biggest reveals",
-      "url": "https://www.wknofm.org/culture-npr/2026-12-10/what-went-down-at-the-2026-game-awards-winners-nominees-and-biggest-reveals",
-      "domain": "wknofm.org",
-      "country": "United States",
-      "topic": "Technology",
-      "lang": "English",
-      "image": "https://npr-production-npr.s3.us-east-1.amazonaws.com/brightspot/50/6c/8414d9d041a88e212c2299490819/manni4.png",
-      "date": "2026-12-12T01:30:00.000Z",
-      "lat": 40.478,
-      "lng": -94.33
-    },
-    {
-      "title": "OpenAI Unveils New AI Model Amid Growing Safety Concerns",
-      "url": "http://www.bgnes.com/technology/openai-unveils-new-ai-model-amid-growing-safety-concerns",
-      "domain": "bgnes.com",
-      "country": "Bulgaria",
-      "topic": "Technology",
-      "lang": "English",
-      "image": "https://www.bgnes.com/static/images/news/2026/12/11/25965/23867.webp",
-      "date": "2026-12-12T01:30:00.000Z",
-      "lat": 40.852,
-      "lng": 22.864
-    },
-    {
-      "title": "Why Howmet Aerospace Soared Almost 6 % Skyward on Friday",
-      "url": "https://www.fool.com/investing/2026/12/11/why-howmet-aerospace-soared-almost-6-skyward-on-friday/?source=iedfolrf0000001",
-      "domain": "fool.com",
-      "country": "United States",
-      "topic": "Technology",
-      "lang": "English",
-      "image": "https://cdn.content.foolcdn.com/images/1umn9qeh/production/131e173bcc51b1aa5e3235c9c5533de56e3ffd51-1672x941.jpg",
-      "date": "2026-12-12T01:30:00.000Z",
-      "lat": 40.946,
-      "lng": -98.53
-    },
-    {
-      "title": "Drones show promise for seeding forages on marginal land",
-      "url": "https://www.gx94radio.com/2026/12/11/drones-show-promise-for-seeding-forages-on-marginal-land/",
-      "domain": "gx94radio.com",
-      "country": "Canada",
-      "topic": "Technology",
-      "lang": "English",
-      "image": "https://www.vmcdn.ca/f/files/saskagtoday/import/sites_2_2024_06_21215708_CFS-Sky-Drone-Inc-T-50-Drone-scaled-e1719028683304.jpg;w=960",
-      "date": "2026-12-12T01:30:00.000Z",
-      "lat": 61.812,
-      "lng": -92.12
-    },
-    {
-      "title": "CISA failed to fully test cybersecurity tools , Inspector General says",
-      "url": "https://www.news4jax.com/news/politics/2026/12/11/cisa-failed-to-fully-test-cybersecurity-tools-inspector-general-says/",
-      "domain": "news4jax.com",
-      "country": "United States",
-      "topic": "Technology",
-      "lang": "English",
-      "image": "https://bc.gmg.io/image/upload/c_thumb,q_auto,w_700,f_jpg/media/gmg/3YANEIKYIJAALDYQOBGJ2Z4C6M.jpg?api_key=news4jax_3f10b25586458189",
-      "date": "2026-12-12T01:30:00.000Z",
-      "lat": 37.748,
-      "lng": -94.708
-    },
-    {
-      "title": "For nine days , millions of Americans have been locked out of their retirement accounts",
-      "url": "https://www.kbia.org/2026-12-11/for-nine-days-millions-of-americans-have-been-locked-out-of-their-retirement-accounts",
-      "domain": "kbia.org",
-      "country": "United States",
-      "topic": "Technology",
-      "lang": "English",
-      "image": "https://npr-production-npr.s3.us-east-1.amazonaws.com/brightspot/67/d8/6f6d44974cc7ad6fbfa116a4977f/ap22203539067633.jpg",
-      "date": "2026-12-12T01:30:00.000Z",
-      "lat": 39.95,
-      "lng": -94.402
-    },
-    {
-      "title": "US to impose export controls on quantum computing technology",
-      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/12/us-to-impose-export-controls-on-quantum-computing-technology",
-      "domain": "freemalaysiatoday.com",
-      "country": "Malaysia",
-      "topic": "Technology",
-      "lang": "English",
-      "image": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=80,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/wp-content/uploads/2025/11/fefc76c6-nvidia.jpg",
-      "date": "2026-12-12T01:30:00.000Z",
-      "lat": 3.388,
-      "lng": 114.492
-    },
-    {
-      "title": "For nine days , millions of Americans have been locked out of their retirement accounts",
-      "url": "https://wnyc.org/npr/nx-s1-6076340",
-      "domain": "wnyc.org",
-      "country": "United States",
-      "topic": "Technology",
-      "lang": "English",
-      "image": "https://npr-production-npr.s3.us-east-1.amazonaws.com/brightspot/67/d8/6f6d44974cc7ad6fbfa116a4977f/ap22203539067633.jpg",
-      "date": "2026-12-12T01:30:00.000Z",
-      "lat": 37.73,
-      "lng": -99.046
-    },
-    {
-      "title": " ( Best - of  Edition from 11 / 13 ) Husbands and wives have a duty to protect their union . ",
-      "url": "https://afr.net:443/podcasts/the-hamilton-corner-with-abraham-hamilton-iii/2026/december/best-of-edition-from-1113-husbands-and-wives-have-a-duty-to-protect-their-union/",
-      "domain": "afr.net",
-      "country": "United States",
-      "topic": "Technology",
-      "lang": "English",
-      "image": "https://afr.net/media/43sjmkny/thc-1200x630.png",
-      "date": "2026-12-12T01:30:00.000Z",
-      "lat": 36.908,
-      "lng": -97.624
-    },
-    {
-      "title": "Sangoma Technologies Corporation Obtains Final Court Approval and All Required Regulatory Approvals for Plan of Arrangement with BRC Group Holdings , Inc . ",
-      "url": "https://www.stratfordbeaconherald.com/press-releases/business-wire/sangoma-technologies-corporation-obtains-final-court-approval-and-all-required-regulatory-approvals-for-plan-of-arrangement-with-brc-group-holdings-inc/",
-      "domain": "stratfordbeaconherald.com",
-      "country": "Canada",
-      "topic": "Technology",
-      "lang": "English",
-      "image": "https://cts.businesswire.com/ct/CT?id=bwnews&sty=20261211622725r1&sid=cnpm5&distro=ftp",
-      "date": "2026-12-12T01:30:00.000Z",
-      "lat": 60.498,
-      "lng": -93.77
-    },
-    {
-      "title": "As an alternative , members is secure virtual credit owing to individuals standard actions",
-      "url": "https://www.15rounds.com/2026/12/11/as-an-alternative-members-is-secure-virtual-credit-owing-to-individuals-standard-actions/",
-      "domain": "15rounds.com",
-      "country": "United States",
-      "topic": "Technology",
-      "lang": "English",
-      "image": "",
-      "date": "2026-12-12T01:30:00.000Z",
-      "lat": 40.964,
-      "lng": -96.508
-    },
-    {
-      "title": "Micron Is Down 36 % From Its High . History Suggests a $5 , 000 Investment Now Will Be Worth This Much by the End of 2027 . ",
-      "url": "https://www.fool.com/investing/2026/12/11/micron-is-down-36-from-its-high-history-suggests-a-5000-investment-now-will-be-worth-this-much-by-the-end-of-2027/?source=iedfolrf0000001",
-      "domain": "fool.com",
-      "country": "United States",
-      "topic": "Technology",
-      "lang": "English",
-      "image": "https://cdn.content.foolcdn.com/images/1umn9qeh/production/8f028e574c4860870eeb9efecebb427d3e6ce8ed-1290x860.jpg",
-      "date": "2026-12-12T01:30:00.000Z",
-      "lat": 39.758,
-      "lng": -97.294
-    },
-    {
-      "title": "Elauwit Connection Announces Leadership Transition and Market Update",
-      "url": "https://www.stratfordbeaconherald.com/press-releases/newsfile/elauwit-connection-announces-leadership-transition-and-market-update/",
-      "domain": "stratfordbeaconherald.com",
-      "country": "Canada",
-      "topic": "Technology",
-      "lang": "English",
-      "image": "",
-      "date": "2026-12-12T01:30:00.000Z",
-      "lat": 59.988,
-      "lng": -96.722
-    },
-    {
-      "title": "For nine days , millions of Americans have been locked out of their retirement accounts",
-      "url": "https://news.wjct.org/tech/2026-12-11/for-nine-days-millions-of-americans-have-been-locked-out-of-their-retirement-accounts",
-      "domain": "news.wjct.org",
-      "country": "United States",
-      "topic": "Technology",
-      "lang": "English",
-      "image": "https://npr-production-npr.s3.us-east-1.amazonaws.com/brightspot/67/d8/6f6d44974cc7ad6fbfa116a4977f/ap22203539067633.jpg",
-      "date": "2026-12-12T01:30:00.000Z",
-      "lat": 39.65,
-      "lng": -95.476
-    },
-    {
-      "title": "Nehring : Why I am proposing a ban on hyperscale data centers",
-      "url": "https://www.heraldnet.com/2026/12/11/nehring-why-i-am-proposing-a-ban-on-hyperscale-data-centers/",
-      "domain": "heraldnet.com",
-      "country": "United States",
-      "topic": "Technology",
-      "lang": "English",
-      "image": "https://www.heraldnet.com/wp-content/uploads/sites/8/2026/12/43171726_web1_Teaser-Nehring-EDH-220527.jpg",
-      "date": "2026-12-12T01:30:00.000Z",
-      "lat": 37.502,
-      "lng": -96.562
-    },
-    {
-      "title": "Why Fortinet Stock Bumped Higher Today | The Motley Fool",
-      "url": "https://www.fool.com/investing/2026/12/11/why-fortinet-stock-bumped-higher-today/?source=iedfolrf0000001",
-      "domain": "fool.com",
-      "country": "United States",
-      "topic": "Technology",
-      "lang": "English",
-      "image": "https://cdn.content.foolcdn.com/images/1umn9qeh/production/0d476aea3d633c9a606e771aa10a7bb9c8d5f660-7680x4050.jpg",
-      "date": "2026-12-12T01:30:00.000Z",
-      "lat": 36.164,
-      "lng": -99.106
-    },
-    {
-      "title": "Mike Yardley : Heritage treats to savour in Macau",
-      "url": "https://www.newstalkzb.co.nz/lifestyle/travel/mike-yardley-heritage-treats-to-savour-in-macau/",
-      "domain": "newstalkzb.co.nz",
-      "country": "New Zealand",
-      "topic": "Technology",
-      "lang": "English",
-      "image": "https://www.newstalkzb.co.nz/media/fwmcphrv/macau-central-waterfront-photo-wikimedia.jpg?rmode=crop&v=1dd8a3dff25fa20&quality=95&scale=both",
-      "date": "2026-12-12T01:30:00.000Z",
-      "lat": -38.906,
-      "lng": 175.344
-    },
-    {
-      "title": "Where does your blood donation go ? An inside look at the Blood Bank of Hawaii new headquarters",
-      "url": "https://www.hawaiinewsnow.com/2026/12/12/where-does-your-blood-donation-go-an-inside-look-blood-bank-hawaiis-new-headquarters/",
-      "domain": "hawaiinewsnow.com",
-      "country": "United States",
-      "topic": "Technology",
-      "lang": "English",
-      "image": "https://gray-khnl-prod.gtv-cdn.com/resizer/v2/OJUMEVUPSBFT5AB75VQRRYNKPQ.png?auth=f1f11e90208773aad534908d38beee035de6388a02804dad68a7a3f8b201edb7&smart=true",
-      "date": "2026-12-12T01:30:00.000Z",
-      "lat": 40.784,
-      "lng": -98.986
-    },
-    {
-      "title": "C3 . ai vs . UiPath : Which Artificial Intelligence Stock Is a Better Buy for 2027 ? ",
-      "url": "https://www.fool.com/coverage/better-buy/2026/12/11/c3-ai-vs-uipath-which-artificial-intelligence-stock-is-a-better-buy-for-2027/?source=iedfolrf0000001",
-      "domain": "fool.com",
-      "country": "United States",
-      "topic": "Technology",
-      "lang": "English",
-      "image": "https://cdn.content.foolcdn.com/images/1umn9qeh/production/2cfd4e56575e2cd8176d6b2470cde5d9e5e75c84-4500x3000.jpg",
-      "date": "2026-12-12T01:30:00.000Z",
-      "lat": 39.764,
-      "lng": -98.416
-    },
-    {
       "title": "Several craft fairs dot Southwest Florida this weekend",
       "url": "https://www.wgcu.org/arts-and-culture/2026-12-11/several-craft-fairs-dot-southwest-florida-this-weekend",
       "domain": "wgcu.org",
@@ -2355,6 +1503,18 @@
       "date": "2026-12-12T01:30:00.000Z",
       "lat": 40.67,
       "lng": -94.354
+    },
+    {
+      "title": "Essence Festival Insider on How The Event Lost Its Way",
+      "url": "https://www.theroot.com/ultimate-essence-festival-insider-on-how-the-event-lost-2000139602",
+      "domain": "theroot.com",
+      "country": "United States",
+      "topic": "Science",
+      "lang": "English",
+      "image": "https://assets-server.theroot.com/wp-content/uploads/2026/12/11142000/Gina_Headshot.jpg",
+      "date": "2026-12-12T01:30:00.000Z",
+      "lat": 38.174,
+      "lng": -97.33
     },
     {
       "title": "Milwaukee mosque was targeted in shooting by a 19 - year - old gunman , authorities say",
@@ -2417,6 +1577,18 @@
       "lng": -4.178
     },
     {
+      "title": "Weekend Guide to Holiday Events in Centre County : Victorian Christmas , Winter Glow ,  The Nutcracker  and More",
+      "url": "https://www.statecollege.com/articles/community/weekend-guide-to-holiday-events-in-centre-county-victorian-christmas-winters-glow-the-nutcracker-and-more/",
+      "domain": "statecollege.com",
+      "country": "United States",
+      "topic": "Science",
+      "lang": "English",
+      "image": "https://www.statecollege.com/wp-content/uploads/2024/12/VictorianXmas-scaled.jpg",
+      "date": "2026-12-12T01:30:00.000Z",
+      "lat": 37.874,
+      "lng": -99.148
+    },
+    {
       "title": "Billion - dollar Guggenheim finally opens in Abu Dhabi",
       "url": "https://news.wjct.org/2026-12-11/billion-dollar-guggenheim-finally-opens-in-abu-dhabi",
       "domain": "news.wjct.org",
@@ -2439,6 +1611,18 @@
       "date": "2026-12-12T01:30:00.000Z",
       "lat": 40.076,
       "lng": -94.534
+    },
+    {
+      "title": "OpenAI Unveils New AI Model Amid Growing Safety Concerns",
+      "url": "http://www.bgnes.com/technology/openai-unveils-new-ai-model-amid-growing-safety-concerns",
+      "domain": "bgnes.com",
+      "country": "Bulgaria",
+      "topic": "Science",
+      "lang": "English",
+      "image": "https://www.bgnes.com/static/images/news/2026/12/11/25965/23867.webp",
+      "date": "2026-12-12T01:30:00.000Z",
+      "lat": 40.852,
+      "lng": 22.864
     },
     {
       "title": "Dr Bachelot on AI - Based Risk Stratification in High - Risk , Node - Positive , HR+ / HER2 – Breast Cancer",
@@ -2477,6 +1661,18 @@
       "lng": 76.748
     },
     {
+      "title": "Why Howmet Aerospace Soared Almost 6 % Skyward on Friday",
+      "url": "https://www.fool.com/investing/2026/12/11/why-howmet-aerospace-soared-almost-6-skyward-on-friday/?source=iedfolrf0000001",
+      "domain": "fool.com",
+      "country": "United States",
+      "topic": "Science",
+      "lang": "English",
+      "image": "https://cdn.content.foolcdn.com/images/1umn9qeh/production/131e173bcc51b1aa5e3235c9c5533de56e3ffd51-1672x941.jpg",
+      "date": "2026-12-12T01:30:00.000Z",
+      "lat": 40.946,
+      "lng": -98.53
+    },
+    {
       "title": "ASU Cancer Research Director , Dr . Manoj Mishra Receives the 2026 Innovative Scientist Award",
       "url": "https://www.wvasfm.org/wvas-local/2026-12-11/asus-cancer-research-director-dr-manoj-mishra-receives-the-2026-innovative-scientist-award",
       "domain": "wvasfm.org",
@@ -2501,6 +1697,18 @@
       "lng": -98.836
     },
     {
+      "title": "Drones show promise for seeding forages on marginal land",
+      "url": "https://www.gx94radio.com/2026/12/11/drones-show-promise-for-seeding-forages-on-marginal-land/",
+      "domain": "gx94radio.com",
+      "country": "Canada",
+      "topic": "Science",
+      "lang": "English",
+      "image": "https://www.vmcdn.ca/f/files/saskagtoday/import/sites_2_2024_06_21215708_CFS-Sky-Drone-Inc-T-50-Drone-scaled-e1719028683304.jpg;w=960",
+      "date": "2026-12-12T01:30:00.000Z",
+      "lat": 61.812,
+      "lng": -92.12
+    },
+    {
       "title": "Annual United Fantasy Flight transforms HNL Airport into winter wonderland for keiki in need",
       "url": "https://www.hawaiinewsnow.com/2026/12/12/annual-united-fantasy-flight-transforms-hnl-airport-into-winter-wonderland-keiki-need/",
       "domain": "hawaiinewsnow.com",
@@ -2523,6 +1731,18 @@
       "date": "2026-12-12T01:30:00.000Z",
       "lat": 19.802,
       "lng": 79.76
+    },
+    {
+      "title": "Quantum BioPharma Announces Repayment of Secured Convertible Debentures and Termination of Private Placement",
+      "url": "https://nationalpost.com/press-releases/globe-newswire/quantum-biopharma-announces-repayment-of-secured-convertible-debentures-and-termination-of-private-placement/",
+      "domain": "nationalpost.com",
+      "country": "Canada",
+      "topic": "Science",
+      "lang": "English",
+      "image": "https://www.globenewswire.com/newsroom/ti?nf=OTg5NDgzNCM4MDEyOTc3IzIyOTY2NjI=",
+      "date": "2026-12-12T01:30:00.000Z",
+      "lat": 59.676,
+      "lng": -96.644
     },
     {
       "title": "Daily rashi Tarot predictions , December 12 , 2026 ; Today tarot pull for every zodiac sign",
@@ -2561,6 +1781,18 @@
       "lng": 79.958
     },
     {
+      "title": "It Ask Dr . Nurse Mama Friday : The Prince of Peace and Your Family Holiday Stress",
+      "url": "https://afr.net:443/podcasts/the-dr-nurse-mama-show-with-jessica-peck/2026/december/its-ask-dr-nurse-mama-friday-the-prince-of-peace-and-your-family-s-holiday-stress/",
+      "domain": "afr.net",
+      "country": "United States",
+      "topic": "Science",
+      "lang": "English",
+      "image": "https://afr.net/media/0h4grf3k/tdnms-1200x630.png",
+      "date": "2026-12-12T01:30:00.000Z",
+      "lat": 38.768,
+      "lng": -99.694
+    },
+    {
       "title": "McWhinney has no secrets over his love of the CFL – Winnipeg Free Press",
       "url": "https://www.winnipegfreepress.com/breakingnews/2026/12/11/mcwhinney-has-no-secrets-over-his-love-of-the-cfl",
       "domain": "winnipegfreepress.com",
@@ -2573,6 +1805,18 @@
       "lng": -94.892
     },
     {
+      "title": "Mitsubishi Power Breaks Ground on New Houston Service & Training Center to Support Growing Power Generation Fleet",
+      "url": "https://nationalpost.com/press-releases/business-wire/mitsubishi-power-breaks-ground-on-new-houston-service-training-center-to-support-growing-power-generation-fleet/",
+      "domain": "nationalpost.com",
+      "country": "Canada",
+      "topic": "Science",
+      "lang": "English",
+      "image": "https://nationalpost.com/wp-content/uploads/sites/2/2026/12/bw20261211090247_r6_0546.jpeg",
+      "date": "2026-12-12T01:30:00.000Z",
+      "lat": 57.18,
+      "lng": -95.714
+    },
+    {
       "title": "  Biochemistry  names next editor in chief",
       "url": "https://cen.acs.org/acs-news/biochemistry-names-next-editor-in-chief/104/web/2026/12",
       "domain": "cen.acs.org",
@@ -2583,6 +1827,18 @@
       "date": "2026-12-12T01:30:00.000Z",
       "lat": 38.774,
       "lng": -96.484
+    },
+    {
+      "title": "Flyway Commercial Park breaks ground on 43 - acre project near Helena airport",
+      "url": "https://www.ktvh.com/news/flyway-commercial-park-breaks-ground-on-43-acre-development-near-helena-airport",
+      "domain": "ktvh.com",
+      "country": "United States",
+      "topic": "Science",
+      "lang": "English",
+      "image": "http://ewscripps-brightspot.s3.amazonaws.com/27/91/4f129f0e49be8bee2cf3581628eb/mt-helena.jpg",
+      "date": "2026-12-12T01:30:00.000Z",
+      "lat": 38.132,
+      "lng": -99.424
     },
     {
       "title": "Accomack County eyes industrial zoning for recreational marijuana stores",
@@ -2693,6 +1949,18 @@
       "lng": -94.276
     },
     {
+      "title": " ( Best - of  Edition from 11 / 13 ) Husbands and wives have a duty to protect their union . ",
+      "url": "https://afr.net:443/podcasts/the-hamilton-corner-with-abraham-hamilton-iii/2026/december/best-of-edition-from-1113-husbands-and-wives-have-a-duty-to-protect-their-union/",
+      "domain": "afr.net",
+      "country": "United States",
+      "topic": "Science",
+      "lang": "English",
+      "image": "https://afr.net/media/43sjmkny/thc-1200x630.png",
+      "date": "2026-12-12T01:30:00.000Z",
+      "lat": 36.908,
+      "lng": -97.624
+    },
+    {
       "title": "Reba McEntire Teams Up With Queen Latifah , The Womack Sisters On Holiday Anthem By Stevie Wonder",
       "url": "https://waco100.iheart.com/content/2026-12-11-reba-mcentire-teams-up-with-queen-latifah-the-womack-sisters-on-holiday-anthem-by-stevie-wonder/",
       "domain": "waco100.iheart.com",
@@ -2765,6 +2033,18 @@
       "lng": -94.832
     },
     {
+      "title": "Ludacris , Davido , and Organized Noize Lead 2027 Black Music & Entertainment Walk of Fame Class",
+      "url": "https://hotaugusta.com/2026/12/11/ludacris-davido-and-organized-noize-lead-2027-black-music-entertainment-walk-of-fame-class/",
+      "domain": "hotaugusta.com",
+      "country": "United States",
+      "topic": "Sports",
+      "lang": "English",
+      "image": "https://hotaugusta.com/uploads/2026/12/GettyImages-2308931134-e1797022813373.jpg?auto=webp",
+      "date": "2026-12-12T01:30:00.000Z",
+      "lat": 39.86,
+      "lng": -96.688
+    },
+    {
       "title": "U . S . draw sets up Sweden showdown at 2027 Women World Cup",
       "url": "https://www.wknofm.org/news-from-npr/2026-12-11/u-s-draw-sets-up-sweden-showdown-at-2027-womens-world-cup",
       "domain": "wknofm.org",
@@ -2775,6 +2055,18 @@
       "date": "2026-12-12T01:30:00.000Z",
       "lat": 35.81,
       "lng": -98.632
+    },
+    {
+      "title": "Wake Forest player discredits  100 % false  Jake Dickert report",
+      "url": "https://awfulannouncing.com/espn/wake-forest-player-pushes-back-on-pete-thamels-jake-dickert-reporting.html",
+      "domain": "awfulannouncing.com",
+      "country": "United States",
+      "topic": "Sports",
+      "lang": "English",
+      "image": "https://cdn1.thecomeback.com/wp-content/uploads/sites/94/2026/12/Untitled-design-26.jpg",
+      "date": "2026-12-12T01:30:00.000Z",
+      "lat": 40.748,
+      "lng": -98.728
     },
     {
       "title": "Major Applewhite response to coaching rumors leaves plenty of room for Alabama speculation",
@@ -2799,6 +2091,18 @@
       "date": "2026-12-12T01:30:00.000Z",
       "lat": 36.308,
       "lng": -96.454
+    },
+    {
+      "title": "Indiana news roundup : Volleyball NCAA run , field conditions at BYU , and more",
+      "url": "https://hoosierstateofmind.com/indiana-news-roundup-volleyball-s-ncaa-run-field-conditions-at-byu-and-more-01m9jyn0da14",
+      "domain": "hoosierstateofmind.com",
+      "country": "United States",
+      "topic": "Sports",
+      "lang": "English",
+      "image": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_33,w_3260,h_1833/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/152/01m9jyrdfgmsv9v3vaj3.jpg",
+      "date": "2026-12-12T01:30:00.000Z",
+      "lat": 39.068,
+      "lng": -95.392
     },
     {
       "title": "Alabama locks up biggest roster retention move with Keelon Russell re - signing",
@@ -2955,42 +2259,6 @@
       "date": "2026-12-12T01:30:00.000Z",
       "lat": 38.234,
       "lng": -96.052
-    },
-    {
-      "title": "We go German with Danny Plett on Christmas Made in Manitoba - PembinaValleyOnline . com - Local news , Weather , Sports , Free Classifieds and Business Listings for the Pembina Valley , Manitoba",
-      "url": "https://pembinavalleyonline.com/articles/we-go-german-with-danny-plett-on-christmas-made-in-manitoba",
-      "domain": "pembinavalleyonline.com",
-      "country": "Canada",
-      "topic": "World",
-      "lang": "English",
-      "image": "https://dht7q8fif4gks.cloudfront.net/2026-12/danny_plett_website_dec2026.jpg",
-      "date": "2026-12-12T01:30:00.000Z",
-      "lat": 57.666,
-      "lng": -94.088
-    },
-    {
-      "title": "Ryanair hit by data leak affecting 500 , 000 passengers",
-      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/12/ryanair-hit-by-data-leak-affecting-500-000-passengers",
-      "domain": "freemalaysiatoday.com",
-      "country": "Malaysia",
-      "topic": "World",
-      "lang": "English",
-      "image": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=80,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/wp-content/uploads/2026/01/b74f0e89-ryanair.jpg",
-      "date": "2026-12-12T01:30:00.000Z",
-      "lat": 3.7,
-      "lng": 109.56
-    },
-    {
-      "title": "Trump On Netanyahu Ousting :  It Was Time  | Newsradio 92 . 7 WBEX",
-      "url": "https://wbex.iheart.com/content/2026-12-11-trump-on-netanyahu-ousting-it-was-time/",
-      "domain": "wbex.iheart.com",
-      "country": "United States",
-      "topic": "World",
-      "lang": "English",
-      "image": "https://i.iheart.com/v3/re/assets.getty/6b1c6f22acbaebcccff3875b?ops=gravity(%22north%22),fit(1200,675),quality(65)",
-      "date": "2026-12-12T01:30:00.000Z",
-      "lat": 39.632,
-      "lng": -96.034
     }
   ]
 }
