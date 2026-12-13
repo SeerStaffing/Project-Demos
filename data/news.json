@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-13T04:45:44.207Z",
+  "generatedAt": "2026-12-13T06:53:38.971Z",
   "source": "GDELT DOC 2.0 API",
   "timespan": "24h",
-  "count": 166,
+  "count": 154,
   "articles": [
     {
       "title": "Australian cyberattacks : Why experts warn that government demands for faster software patching could be costly and complex for businesses",
@@ -1781,102 +1781,6 @@
       "lng": -94.258
     },
     {
-      "title": "Three Maritime Giants Compete for Corozal and Telfers Ports . The Bidding War for the Panama Canal Ports Continues . ",
-      "url": "https://newsroompanama.com/2026/12/12/three-maritime-giants-compete-for-corozal-and-telfers-ports-the-bidding-war-for-the-panama-canal-ports-continues/",
-      "domain": "newsroompanama.com",
-      "country": "Panama",
-      "topic": "World",
-      "lang": "English",
-      "image": "https://newsroompanama.com/wp-content/uploads/2025/02/panama-canal-13.jpg",
-      "date": "2026-12-13T03:00:00.000Z",
-      "lat": 9.108,
-      "lng": -77.606
-    },
-    {
-      "title": "GHANA - ACCRA - AFRO GASTRO FESTIVAL",
-      "url": "http://www.africaleader.com/news/279500661/ghana-accra-afro-gastro-festival",
-      "domain": "africaleader.com",
-      "country": "South Africa",
-      "topic": "World",
-      "lang": "English",
-      "image": "https://chitra-api.kreatio.com/api/v1/wps/7bdb7fa/4cc17529-6410-4abf-a236-846d933e13a9/0/XxjpbeE000058-20261213-PEPFN0A001-600x315.jpg",
-      "date": "2026-12-13T03:00:00.000Z",
-      "lat": -28.562,
-      "lng": 25.872
-    },
-    {
-      "title": "SuperSport & CANAL+ Sport Bring FIFA Intercontinental Cup Showdown to Africa | PlaneteAfrique",
-      "url": "https://planeteafrique.com/Actualites/index.asp?affiche=News_Display.asp&ID=19114",
-      "domain": "planeteafrique.com",
-      "country": "Niger",
-      "topic": "World",
-      "lang": "English",
-      "image": "https://Planeteafrique.com/Actualites/Photo1.asp?ID=19114",
-      "date": "2026-12-13T03:00:00.000Z",
-      "lat": 15.736,
-      "lng": 9.518
-    },
-    {
-      "title": "Iran Mojtaba Khamenei Rejects Calls To Become Top Shia Religious Authority",
-      "url": "https://www.eurasiareview.com/13122026-irans-mojtaba-khamenei-rejects-calls-to-become-top-shia-religious-authority/",
-      "domain": "eurasiareview.com",
-      "country": "United States",
-      "topic": "World",
-      "lang": "English",
-      "image": "https://www.eurasiareview.com/wp-content/uploads/2026/08/a-315.jpg",
-      "date": "2026-12-13T03:00:00.000Z",
-      "lat": 35.768,
-      "lng": -97.108
-    },
-    {
-      "title": "Canada unveils  responsible  China pivot in first foreign policy plan in 20 years",
-      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/13/canada-unveils-responsible-china-pivot-in-first-foreign-policy-plan-in-20-years",
-      "domain": "thestar.com.my",
-      "country": "Malaysia",
-      "topic": "World",
-      "lang": "English",
-      "image": "https://apicms.thestar.com.my/uploads/images/2026/12/13/4257636.jpg",
-      "date": "2026-12-13T03:00:00.000Z",
-      "lat": 5.032,
-      "lng": 112.836
-    },
-    {
-      "title": "Inside The European Parliament Far - Right Group Chat",
-      "url": "https://www.eurasiareview.com/13122026-inside-the-european-parliaments-far-right-group-chat/",
-      "domain": "eurasiareview.com",
-      "country": "United States",
-      "topic": "World",
-      "lang": "English",
-      "image": "https://www.eurasiareview.com/wp-content/uploads/2019/04/b-33-e1713051644758.jpg",
-      "date": "2026-12-13T03:00:00.000Z",
-      "lat": 40.502,
-      "lng": -99.514
-    },
-    {
-      "title": "আসিফ মাহমুদের গাড়ি লক্ষ্য করে পেট্রোল বোমা নিক্ষেপ - 24 Live Newspaper",
-      "url": "https://www.bangla.24livenewspaper.com/post-165345",
-      "domain": "bangla.24livenewspaper.com",
-      "country": "Bangladesh",
-      "topic": "World",
-      "lang": "English",
-      "image": "https://www.bangla.24livenewspaper.com/images/bangladesh/1797127716-asif-mahmud-5bb3.jpg",
-      "date": "2026-12-13T03:00:00.000Z",
-      "lat": 22.464,
-      "lng": 91.476
-    },
-    {
-      "title": "British Prime Minister Burnham Says He Stockpiling Water and Dog Food",
-      "url": "https://www.breitbart.com/national-security/2026/12/12/british-prime-minsiter-burnham-says-hes-stockpiling-water-and-dog-food-amid-looming-threats/",
-      "domain": "breitbart.com",
-      "country": "United States",
-      "topic": "World",
-      "lang": "English",
-      "image": "https://media.breitbart.com/media/2026/12/55612314602_4ab7354d68_o-2-640x335.jpg",
-      "date": "2026-12-13T03:00:00.000Z",
-      "lat": 38.954,
-      "lng": -97.186
-    },
-    {
       "title": "PM Modi highlights India growth story in Toronto , cites Chandrayaan success , 7 . 9 per cent GDP growth",
       "url": "http://www.europesun.com/news/279498889/pm-modi-highlights-india-growth-story-in-toronto-cites-chandrayaan-success-79-per-cent-gdp-growth",
       "domain": "europesun.com",
@@ -1947,54 +1851,6 @@
       "date": "2026-12-12T08:30:00.000Z",
       "lat": -28.77,
       "lng": 134.038
-    },
-    {
-      "title": "At least 25 students abducted from Nigerian school",
-      "url": "http://www.neworleanssun.com/news/279496066/at-least-25-students-abducted-from-nigerian-school",
-      "domain": "neworleanssun.com",
-      "country": "United States",
-      "topic": "World",
-      "lang": "English",
-      "image": "https://chitra-api.kreatio.com/api/v1/wps/d865c7d/c76655c8-2e30-42a9-bbba-20aac312c339/1/8-Nigeria-abduction-600x315.jpg",
-      "date": "2026-12-12T08:30:00.000Z",
-      "lat": 35.678,
-      "lng": -98.764
-    },
-    {
-      "title": "Discover Romania Living Heritage",
-      "url": "http://www.dhakacourier.com.bd/news/Society/Discover-Romania%E2%80%99s-Living-Heritage/10702",
-      "domain": "dhakacourier.com.bd",
-      "country": "Bangladesh",
-      "topic": "World",
-      "lang": "English",
-      "image": "https://sgp1.digitaloceanspaces.com/dhakacourier-bucket/news/rUgaKWPmJBdS4l5iQ8bfhDmer04tV8BDKwIYoUfs.jpg",
-      "date": "2026-12-12T08:30:00.000Z",
-      "lat": 24.264,
-      "lng": 89.502
-    },
-    {
-      "title": "Horrified friends watch as crocodile drags kayaker out of boat and kills him",
-      "url": "https://www.dailystar.co.uk/news/world-news/horrified-friends-watch-crocodile-drags-37963278",
-      "domain": "dailystar.co.uk",
-      "country": "United Kingdom",
-      "topic": "World",
-      "lang": "English",
-      "image": "https://i2-prod.dailystar.co.uk/article37963277.ece/ALTERNATES/s1200d/0_Two-kayakers-caught-the-horrific-moment.jpg",
-      "date": "2026-12-12T08:30:00.000Z",
-      "lat": 56.826,
-      "lng": -0.146
-    },
-    {
-      "title": "How New Shipping Containers Reach U . S . Buyers",
-      "url": "https://newsroompanama.com/2026/12/11/how-new-shipping-containers-reach-u-s-buyers-from-the-factory-to-your-yard/",
-      "domain": "newsroompanama.com",
-      "country": "Panama",
-      "topic": "World",
-      "lang": "English",
-      "image": "https://newsroompanama.com/wp-content/uploads/2026/12/canal.jpg",
-      "date": "2026-12-12T08:30:00.000Z",
-      "lat": 9.372,
-      "lng": -78.164
     }
   ]
 }
